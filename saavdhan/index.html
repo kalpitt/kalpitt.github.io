@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" data-look="glass">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var q = new URLSearchParams(window.location.search).get('look');
+        var l = (q === 'paper' || q === 'glass') ? q : window.localStorage.getItem('kalpit-look');
+        if (l === 'paper') d.setAttribute('data-look', 'paper');
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description" content="Saavdhan (सावधान): a free, offline Android app that finds scam and spyware apps on a parent&#39;s phone, explains the risk in Hindi or English, and guides the fix." />
+  <title>Saavdhan: free offline anti-scam app | Kalpit Tiwari</title>
+
+    <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kalpit Tiwari" />
+  <meta property="og:title" content="Saavdhan: find the scam app on your parent's phone, offline" />
+  <meta property="og:description" content="A free Android app for Indian families: finds scam and spyware apps, explains the risk in Hindi or English, and walks you to the fix. It never goes online." />
+  <meta property="og:image" content="https://kalpit.me/social-preview.png" />
+  <meta property="og:url" content="https://kalpit.me/saavdhan/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kalpit.me/saavdhan/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="/assets/saavdhan-DG1peyhw.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-k1SOxtMh.js">
+  <link rel="modulepreload" crossorigin href="/assets/home-CF0hwqnS.js">
+  <link rel="stylesheet" crossorigin href="/assets/home-DJOXRpQ0.css">
+  <link rel="stylesheet" crossorigin href="/assets/design-Bp9TGzJA.css">
+</head>
+<body class="sub sub--saavdhan">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/">Kalpit Tiwari</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#work">Work</a>
+      <a href="/#apps">Products</a>
+      <a href="/dispatch/">Dispatch</a>
+            <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <fieldset class="look-switch look-switch--header">
+      <legend class="look-label">Look</legend>
+      <label><input type="radio" name="look-header" value="glass" checked /><span>Glass</span></label>
+      <label><input type="radio" name="look-header" value="paper" /><span>Paper</span></label>
+    </fieldset>
+    <button type="button" class="look-flip" aria-label="Switch to the Paper look">Paper</button>
+    <a class="btn btn-dark" href="mailto:tiwari.kalpit@gmail.com">Say namaste<span class="btn-arrow" aria-hidden="true"> →</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero sub-hero" aria-labelledby="hero-title">
+      <div class="shape shape-sun" aria-hidden="true"></div>
+      <div class="shape shape-pink" aria-hidden="true"></div>
+      <div class="sub-hero-top">
+        <p class="eyebrow">Android · Free · v0.7.0</p>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" id="lang-en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" id="lang-hi" aria-pressed="false">हिन्दी</button>
+        </div>
+      </div>
+      <h1 id="hero-title"><span class="i18n-en">Is a scam app on your parent's phone?</span><span class="i18n-hi" lang="hi" hidden>क्या आपके माता-पिता के फ़ोन में scam app है?</span></h1>
+      <p class="hero-sub"><span class="i18n-en">Saavdhan (सावधान, &ldquo;be alert&rdquo;) finds dangerous apps, explains the risk in Hindi or English, and opens the screen to fix them. Offline and free.</span><span class="i18n-hi" lang="hi" hidden>सावधान ख़तरनाक apps ढूँढता है, ख़तरा आसान भाषा में समझाता है, और सही settings screen तक ले जाता है। पूरी तरह offline, हिन्दी और English में, और मुफ़्त।</span></p>
+      <p class="hero-actions">
+        <a class="btn btn-dark" href="https://github.com/kalpitt/saavdhan/releases/latest/download/saavdhan.apk"><span class="i18n-en">Download for Android</span><span class="i18n-hi" lang="hi" hidden>Android के लिए डाउनलोड करें</span></a>
+        <a class="btn btn-line" href="https://github.com/kalpitt/saavdhan" target="_blank" rel="noopener">View on GitHub</a>
+      </p>
+      <p class="h-tags sub-tags"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> <span class="i18n-en">No internet permission</span><span class="i18n-hi" lang="hi" hidden>कोई internet permission नहीं</span></span><span><a href="https://github.com/kalpitt/saavdhan/actions" target="_blank" rel="noopener">Checked on every build</a></span></p>
+    </section>
+
+    <section class="sub-body" aria-label="About Saavdhan">
+      <div class="sub-grid">
+        <div class="card sub-wide">
+          <h2 class="card-label">It arrives on WhatsApp, looking like this</h2>
+          <div class="lure-grid">
+            <div class="lure-card">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+              <code>Shaadi-invitation.apk</code>
+            </div>
+            <div class="lure-card">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-5 9 5-9 5-9-5z"></path><path d="M3 8v9l9 5 9-5V8"></path><path d="M12 13v9"></path></svg>
+              <code>Courier-delivery-update.apk</code>
+            </div>
+            <div class="lure-card">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"></path><path d="M14 3v5h5"></path><path d="M9 13h6M9 17h6"></path></svg>
+              <code>KYC-verification.apk</code>
+            </div>
+            <div class="lure-card">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"></path></svg>
+              <code>Electricity-bill.apk</code>
+            </div>
+          </div>
+          <p class="sub-note">One tap installs banking malware that reads OTPs and empties accounts.</p>
+        </div>
+
+        <div class="card sub-wide">
+          <h2 class="card-label">Detect, explain, guide</h2>
+          <div class="sd-phones">
+            <figure class="sd-phone">
+              <div class="sd-phone-frame"><img src="/saavdhan/screenshots/detect.webp" width="540" height="1200" alt="Saavdhan scan results screen, risk-tinted cards with the most dangerous apps shown first" loading="lazy" /></div>
+              <figcaption><span class="sd-phone-caption">Detect</span><span class="sd-phone-sub">One-tap scan, riskiest apps first</span></figcaption>
+            </figure>
+            <figure class="sd-phone">
+              <div class="sd-phone-frame"><img src="/saavdhan/screenshots/explain.webp" width="540" height="1200" alt="Saavdhan app detail screen explaining in plain language why an app looks risky" loading="lazy" /></div>
+              <figcaption><span class="sd-phone-caption">Explain</span><span class="sd-phone-sub">Plain reasons, not just a score</span></figcaption>
+            </figure>
+            <figure class="sd-phone">
+              <div class="sd-phone-frame"><img src="/saavdhan/screenshots/guide.webp" width="540" height="1200" alt="Saavdhan guided cleanup checklist walking through removing a dangerous app's powers" loading="lazy" /></div>
+              <figcaption><span class="sd-phone-caption">Guide</span><span class="sd-phone-sub">Step-by-step clean-up, one tap at a time</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">What v0.7.0 does</h2>
+          <ul class="sub-list">
+            <li><b>One-tap scan</b> of every app, with a risk level and reasons.</li>
+            <li><b>A clean-up checklist</b> that removes a dangerous app's access, then confirms it's gone.</li>
+            <li><b>A watchdog</b> that warns when a newly installed app looks dangerous.</li>
+            <li><b>Flags apps installed from WhatsApp</b> and similar apps.</li>
+            <li><b>Opens the right settings screen</b>, with fallbacks for Samsung, Xiaomi, Oppo, Vivo and Huawei.</li>
+            <li><b>&ldquo;Send result to family&rdquo;</b> works offline.</li>
+          </ul>
+          <p class="small">Signed release on GitHub. Play Store listing prepared, not yet submitted.</p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">What it doesn't do</h2>
+          <ul class="sub-list">
+            <li><b>No malware database.</b> It judges how apps behave, so it can raise false alarms and miss new threats.</li>
+            <li><b>No online updates.</b> Detection rules change only with an app update.</li>
+            <li><b>Some settings only you can change.</b> Android keeps them for the phone's owner.</li>
+            <li><b>Money already stolen?</b> Call 1930, India's cyber-crime helpline, and your bank.</li>
+          </ul>
+        </div>
+
+        <div class="card" id="case-study">
+          <h2 class="card-label">For engineers</h2>
+          <p class="sub-text">The risk engine is plain Kotlin with no Android code, so it is easy to test. It scores risky permission combinations, installs from a messenger, names that imitate trusted brands and missing trusted signatures. Each result lists its ranked reasons. The build fails if the internet permission appears or any on-screen line lacks Hindi.</p>
+          <p class="h-tags"><span><a href="https://github.com/kalpitt/saavdhan/actions" target="_blank" rel="noopener">136 tests</a></span><span><a href="https://github.com/kalpitt/saavdhan/releases/tag/v0.7.0" target="_blank" rel="noopener">Signed v0.7.0</a></span></p>
+          <ul class="pills"><li>Kotlin</li><li>Jetpack Compose</li><li>WorkManager</li><li>GitHub Actions CI</li><li>MIT licensed</li></ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">Why I built it</h2>
+          <p class="sub-text">My own family got scam APKs on WhatsApp. Most security apps want internet access and personal data, so families hesitate to install them.</p>
+          <p class="sub-links"><a href="/saavdhan/privacy.html">Privacy policy</a> <a href="/">← Back to Kalpit Tiwari</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-look">
+      <p>Prefer paper? Switch looks.</p>
+      <fieldset class="look-switch look-switch--footer">
+        <legend class="look-label">Look</legend>
+        <label><input type="radio" name="look-footer" value="glass" checked /><span>Glass</span></label>
+        <label><input type="radio" name="look-footer" value="paper" /><span>Paper</span></label>
+      </fieldset>
+    </div>
+    <p class="footer-links">
+      <a href="mailto:tiwari.kalpit@gmail.com">Email</a> ·
+      <a href="https://linkedin.com/in/kalpitt" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/kalpitt" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.instagram.com/kalpit_tiwari/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://x.com/kalpit_tiwari" target="_blank" rel="noopener">X</a> ·
+      <a href="/dispatch/">Dispatch</a> ·
+      <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </p>
+  </footer>
+
+  <script>
+    (function () {
+      var enBtn = document.getElementById('lang-en');
+      var hiBtn = document.getElementById('lang-hi');
+      if (!enBtn || !hiBtn) { return; }
+      var enEls = document.querySelectorAll('.i18n-en');
+      var hiEls = document.querySelectorAll('.i18n-hi');
+      function setLang(lang) {
+        var isHi = lang === 'hi';
+        enEls.forEach(function (el) { el.hidden = isHi; });
+        hiEls.forEach(function (el) { el.hidden = !isHi; });
+        enBtn.classList.toggle('active', !isHi);
+        hiBtn.classList.toggle('active', isHi);
+        enBtn.setAttribute('aria-pressed', String(!isHi));
+        hiBtn.setAttribute('aria-pressed', String(isHi));
+      }
+      enBtn.addEventListener('click', function () { setLang('en'); });
+      hiBtn.addEventListener('click', function () { setLang('hi'); });
+    })();
+  </script>
+</body>
+</html>

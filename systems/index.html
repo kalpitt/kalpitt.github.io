@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-look="glass">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var q = new URLSearchParams(window.location.search).get('look');
+        var l = (q === 'paper' || q === 'glass') ? q : window.localStorage.getItem('kalpit-look');
+        if (l === 'paper') d.setAttribute('data-look', 'paper');
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description" content="How Kalpit Tiwari builds products with AI coding agents: written rules in every repo, automated checks, AI reviewers, project notes, decision records and human sign-off." />
+  <title>How I build with AI | Kalpit Tiwari</title>
+
+    <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kalpit Tiwari" />
+  <meta property="og:title" content="How I build with AI" />
+  <meta property="og:description" content="Written rules, automated checks, AI reviewers and human sign-off: what I put around AI coding agents so I can trust what they ship." />
+  <meta property="og:image" content="https://kalpit.me/social-preview.png" />
+  <meta property="og:url" content="https://kalpit.me/systems/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kalpit.me/systems/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="/assets/systems-DG1peyhw.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-k1SOxtMh.js">
+  <link rel="modulepreload" crossorigin href="/assets/home-CF0hwqnS.js">
+  <link rel="stylesheet" crossorigin href="/assets/home-DJOXRpQ0.css">
+  <link rel="stylesheet" crossorigin href="/assets/design-Bp9TGzJA.css">
+</head>
+<body class="sub sub--systems">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/">Kalpit Tiwari</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#apps">Products</a>
+      <a href="/#work">Work</a>
+      <a href="/dispatch/">Dispatch</a>
+            <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <fieldset class="look-switch look-switch--header">
+      <legend class="look-label">Look</legend>
+      <label><input type="radio" name="look-header" value="glass" checked /><span>Glass</span></label>
+      <label><input type="radio" name="look-header" value="paper" /><span>Paper</span></label>
+    </fieldset>
+    <button type="button" class="look-flip" aria-label="Switch to the Paper look">Paper</button>
+    <a class="btn btn-dark" href="mailto:tiwari.kalpit@gmail.com">Say namaste<span class="btn-arrow" aria-hidden="true"> →</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero sub-hero" aria-labelledby="hero-title">
+      <div class="shape shape-sun" aria-hidden="true"></div>
+      <div class="shape shape-pink" aria-hidden="true"></div>
+      <p class="eyebrow">How I work</p>
+      <h1 id="hero-title">How I build with AI</h1>
+      <p class="hero-sub">AI coding agents write most of the code for my six products. My work is the rules, checks and notes around them, so I can trust what they ship.</p>
+      <p class="h-tags sub-tags"><span>5 live apps, 1 in progress</span><span>1,000+ automated tests</span><span>40+ decision records</span><span>Claude Code · Cursor · Antigravity</span></p>
+    </section>
+
+    <section class="sub-body" aria-label="Details">
+      <div class="sub-grid">
+        <div class="card">
+          <h2 class="card-label">1 · Written rules in every repo</h2>
+          <p class="sub-text">Each project has an operating manual (<code>AGENTS.md</code>) that every AI tool reads before it touches code: what the product is for, the rules that never break, and what &ldquo;done&rdquo; means.</p>
+          <p class="small">&ldquo;The model never computes a financial number.&rdquo; &ldquo;This app never touches the internet.&rdquo; &ldquo;Audio never leaves the Mac.&rdquo;</p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">2 · Checks enforce the important rules</h2>
+          <ul class="sub-list">
+            <li><b>Build checks</b> fail if Saavdhan gets internet permission, a screen line lacks Hindi, or a learnai.how page drifts from its template.</li>
+            <li><b>This site</b> blocks publishing if a private file, a broken link or a false product claim would go live.</li>
+            <li><b>Glass's grounding check</b> rejects any number that doesn't trace back to a cited source.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">3 · AI reviewers check the work</h2>
+          <ul class="sub-list">
+            <li>One checks every real change to Glass against its core rules.</li>
+            <li>One reviews dictation-app changes that touch permissions or typing.</li>
+            <li>One turns scam-app news into offline detection rules for Saavdhan.</li>
+            <li>One checks claims about AI tools in learnai.how articles against a list of facts.</li>
+          </ul>
+          <p class="small">Reviewers report problems. The agent that wrote the change fixes them. I make the final call.</p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">4 · Notes that outlive the chat</h2>
+          <ul class="sub-list">
+            <li><b>Project notes:</b> a current-state file and a note at the end of every session, so the next agent, in any tool, starts where the last one stopped.</li>
+            <li><b>Decision records:</b> every hard-to-reverse choice, with its reasons. Agents propose them. Only I accept them.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">5 · Agents run on their own, up to a limit</h2>
+          <ul class="sub-list">
+            <li>One tested improvement per commit, no commit if a test fails, and a stop after ten commits to report to me.</li>
+            <li>In most repos only I merge to main. In Switch Karle an agent may merge once every check passes, then must watch the deploy and roll it back if the live check fails.</li>
+            <li>One overnight run made twelve tested improvements to Saavdhan.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">6 · The right model for each job</h2>
+          <p class="sub-text">The most capable models do design, code that has to be trusted, and long unsupervised runs. Cheaper models do well-specified work, because a written spec plus tests makes the result predictable.</p>
+        </div>
+
+        <div class="card sub-wide">
+          <h2 class="card-label">One week, every repo (July 2026)</h2>
+          <ul class="sub-list">
+            <li><b>Glass:</b> a 700-line research plan and a 14-task breakdown from a real 140-page annual report, before any code.</li>
+            <li><b>VivoType:</b> a ten-commit unsupervised run on the text clean-up, reviewed by me as one batch.</li>
+            <li><b>Saavdhan:</b> three offline detection rules for 2026 scam-app campaigns, tested and released.</li>
+          </ul>
+        </div>
+
+        <div class="card sub-wide">
+          <h2 class="card-label">Why this matters at work</h2>
+          <p class="sub-text">Teams adopting AI need the same controls: rules enforced by checks, a written record of decisions, separate AI for doing and checking, and human sign-off where the risk is. I run this every day on my own products.</p>
+          <p class="sub-links"><a href="mailto:tiwari.kalpit@gmail.com">Email me</a> <a href="/flagship/">Glass case study</a> <a href="/saavdhan/">Saavdhan</a> <a href="/">← Back to Kalpit Tiwari</a></p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-look">
+      <p>Prefer paper? Switch looks.</p>
+      <fieldset class="look-switch look-switch--footer">
+        <legend class="look-label">Look</legend>
+        <label><input type="radio" name="look-footer" value="glass" checked /><span>Glass</span></label>
+        <label><input type="radio" name="look-footer" value="paper" /><span>Paper</span></label>
+      </fieldset>
+    </div>
+    <p class="footer-links">
+      <a href="mailto:tiwari.kalpit@gmail.com">Email</a> ·
+      <a href="https://linkedin.com/in/kalpitt" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/kalpitt" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.instagram.com/kalpit_tiwari/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://x.com/kalpit_tiwari" target="_blank" rel="noopener">X</a> ·
+      <a href="/dispatch/">Dispatch</a> ·
+      <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </p>
+  </footer>
+
+</body>
+</html>

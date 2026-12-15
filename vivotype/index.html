@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-look="glass">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var q = new URLSearchParams(window.location.search).get('look');
+        var l = (q === 'paper' || q === 'glass') ? q : window.localStorage.getItem('kalpit-look');
+        if (l === 'paper') d.setAttribute('data-look', 'paper');
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description" content="VivoType: free, open-source, near-instant dictation for Mac. Hold a key, speak, let go, and the text appears in any app. Nothing is uploaded." />
+  <title>VivoType: on-device dictation for Mac | Kalpit Tiwari</title>
+
+    <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kalpit Tiwari" />
+  <meta property="og:title" content="VivoType: on-device dictation for Mac" />
+  <meta property="og:description" content="Let go of the key, and the text is already there. Nothing leaves your Mac." />
+  <meta property="og:image" content="https://kalpit.me/social-preview.png" />
+  <meta property="og:url" content="https://kalpit.me/vivotype/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kalpit.me/vivotype/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VivoType",
+    "operatingSystem": "macOS",
+    "applicationCategory": "UtilityApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "url": "https://kalpit.me/vivotype/",
+    "author": {
+      "@type": "Person",
+      "name": "Kalpit Tiwari",
+      "url": "https://kalpit.me"
+    }
+  }
+  </script>
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="/assets/vivotype-DG1peyhw.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-k1SOxtMh.js">
+  <link rel="modulepreload" crossorigin href="/assets/home-CF0hwqnS.js">
+  <link rel="stylesheet" crossorigin href="/assets/home-DJOXRpQ0.css">
+  <link rel="stylesheet" crossorigin href="/assets/design-Bp9TGzJA.css">
+</head>
+<body class="sub sub--vivotype">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/">Kalpit Tiwari</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#apps">Products</a>
+      <a href="/#work">Work</a>
+      <a href="/dispatch/">Dispatch</a>
+            <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <fieldset class="look-switch look-switch--header">
+      <legend class="look-label">Look</legend>
+      <label><input type="radio" name="look-header" value="glass" checked /><span>Glass</span></label>
+      <label><input type="radio" name="look-header" value="paper" /><span>Paper</span></label>
+    </fieldset>
+    <button type="button" class="look-flip" aria-label="Switch to the Paper look">Paper</button>
+    <a class="btn btn-dark" href="mailto:tiwari.kalpit@gmail.com">Say namaste<span class="btn-arrow" aria-hidden="true"> →</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero sub-hero" aria-labelledby="hero-title">
+      <div class="shape shape-sun" aria-hidden="true"></div>
+      <div class="shape shape-pink" aria-hidden="true"></div>
+      <p class="eyebrow">Dictation for Mac · v0.3.0</p>
+      <h1 id="hero-title">Let go of the key, and the text is already there.</h1>
+      <p class="hero-sub">Hold a key, talk, let go. VivoType turns your speech into text on your own Mac and types it into whatever app you're in. A sentence usually appears in under a second on my Mac, because nothing goes to a server.</p>
+      <p class="hero-actions"><a class="btn btn-dark" href="#get-it">Get it</a> <a class="btn btn-line" href="https://github.com/kalpitt/VivoType" target="_blank" rel="noopener">View on GitHub</a></p>
+      <p class="h-tags sub-tags"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> No network calls while you dictate</span><span>No account</span><span><a href="https://github.com/kalpitt/VivoType" target="_blank" rel="noopener">MIT licensed</a></span></p>
+    </section>
+
+    <section class="sub-body" aria-label="Details">
+      <div class="sub-grid">
+        <div class="card">
+          <h2 class="card-label">Made for Indian English</h2>
+          <ul class="sub-rows">
+            <li><code>"Rs 500" or "500 rupees"</code><span aria-hidden="true">→</span><code>"₹500"</code></li>
+            <li><code>"100k users"</code><span aria-hidden="true">→</span><code>"1 lakh users"</code></li>
+            <li><code>"Bangalore"</code><span aria-hidden="true">→</span><code>"Bengaluru"</code></li>
+          </ul>
+          <p class="sub-text">It fixes rupee amounts, Indian place names and the names in your contacts. Add your own words, and turn the rupee change off in apps like a code editor.</p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">How it works</h2>
+          <ol class="sub-steps"><li>Hold the key</li><li>Speak normally</li><li>Let go. The text appears where you were typing</li></ol>
+          <p class="sub-text">Works in any Mac app you can type in: mail, documents, chat, code.</p>
+          <p class="small">New in v0.3.0: correct a wrong word and it offers to remember it. Off by default.</p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">What it doesn't do</h2>
+          <ul class="sub-list">
+            <li><b>English only.</b> No Hindi or other languages yet.</li>
+            <li><b>Mac only.</b> There is no Windows app.</li>
+            <li><b>Dictation, not meeting notes.</b> It types what you say. It doesn't record meetings.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">For engineers</h2>
+          <p class="sub-text">265 automated tests at 93.5% coverage run on every change. Part of the text clean-up was built in a ten-commit run by an AI agent: each commit tested and logged, then reviewed by me as one batch.</p>
+          <p class="h-tags"><span><a href="https://github.com/kalpitt/VivoType/actions/workflows/test.yml" target="_blank" rel="noopener">265 tests</a></span></p>
+        </div>
+
+        <div class="card sub-wide" id="get-it">
+          <h2 class="card-label">Get it</h2>
+          <p class="sub-text">v0.3.0. Install with Homebrew, no coding needed.</p>
+          <pre class="sub-code"><code>brew tap kalpitt/vivotype
+brew install --cask vivotype</code></pre>
+          <p class="sub-text">No Homebrew? Use the one-line installer or the download in the <a href="https://github.com/kalpitt/VivoType#getting-started" target="_blank" rel="noopener">install guide</a>.</p>
+          <p class="small">Needs an Apple Silicon Mac (M1 or later) on macOS 13 or later. The first launch downloads the speech model (about 466 MB) once.</p>
+          <p class="sub-links"><a href="https://github.com/kalpitt/VivoType/releases" target="_blank" rel="noopener">Release notes →</a> <a href="/">← Back to Kalpit Tiwari</a></p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-look">
+      <p>Prefer paper? Switch looks.</p>
+      <fieldset class="look-switch look-switch--footer">
+        <legend class="look-label">Look</legend>
+        <label><input type="radio" name="look-footer" value="glass" checked /><span>Glass</span></label>
+        <label><input type="radio" name="look-footer" value="paper" /><span>Paper</span></label>
+      </fieldset>
+    </div>
+    <p class="footer-links">
+      <a href="mailto:tiwari.kalpit@gmail.com">Email</a> ·
+      <a href="https://linkedin.com/in/kalpitt" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/kalpitt" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.instagram.com/kalpit_tiwari/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://x.com/kalpit_tiwari" target="_blank" rel="noopener">X</a> ·
+      <a href="/dispatch/">Dispatch</a> ·
+      <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </p>
+  </footer>
+
+</body>
+</html>
