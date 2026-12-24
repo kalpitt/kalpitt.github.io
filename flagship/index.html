@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-look="glass">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var q = new URLSearchParams(window.location.search).get('look');
+        var l = (q === 'paper' || q === 'glass') ? q : window.localStorage.getItem('kalpit-look');
+        if (l === 'paper') d.setAttribute('data-look', 'paper');
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description" content="Glass, a tool Kalpit Tiwari is building: it reads an Indian company&#39;s annual report and flags accounting risks, with every number traced to its page." />
+  <title>Glass: an AI analyst that shows its sources | Kalpit Tiwari</title>
+
+    <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kalpit Tiwari" />
+  <meta property="og:title" content="Glass: an AI analyst that shows its sources" />
+  <meta property="og:description" content="Maths in code, words from the model: a red-flag analyst whose every number traces back to the page it came from." />
+  <meta property="og:image" content="https://kalpit.me/social-preview.png" />
+  <meta property="og:url" content="https://kalpit.me/flagship/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://kalpit.me/flagship/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="module" crossorigin src="/assets/flagship-DEVt_ugg.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-k1SOxtMh.js">
+  <link rel="modulepreload" crossorigin href="/assets/home-C1RCsAHG.js">
+  <link rel="stylesheet" crossorigin href="/assets/home-B3j2OTMB.css">
+  <link rel="stylesheet" crossorigin href="/assets/design-Bp9TGzJA.css">
+</head>
+<body class="sub sub--glass">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/">Kalpit Tiwari</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/#apps">Products</a>
+      <a href="/#work">Work</a>
+      <a href="/dispatch/">Dispatch</a>
+            <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <fieldset class="look-switch look-switch--header">
+      <legend class="look-label">Look</legend>
+      <label><input type="radio" name="look-header" value="glass" checked /><span>Glass</span></label>
+      <label><input type="radio" name="look-header" value="paper" /><span>Paper</span></label>
+    </fieldset>
+    <button type="button" class="look-flip" aria-label="Switch to the Paper look">Paper</button>
+    <a class="btn btn-dark" href="mailto:tiwari.kalpit@gmail.com">Say namaste<span class="btn-arrow" aria-hidden="true"> →</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero sub-hero" aria-labelledby="hero-title">
+      <div class="shape shape-sun" aria-hidden="true"></div>
+      <div class="shape shape-pink" aria-hidden="true"></div>
+      <p class="eyebrow">Case study · Being built</p>
+      <h1 id="hero-title">Glass: an AI analyst that shows its sources</h1>
+      <p class="hero-sub">Glass reads a listed Indian company's annual report and lists the accounting and solvency red flags to look into. Each flag has a severity, a confidence level and the page it came from. A person decides what to escalate.</p>
+      <p class="hero-actions"><a class="btn btn-dark" href="mailto:tiwari.kalpit@gmail.com">Email me</a></p>
+      <p class="h-tags sub-tags"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> Every number traced to its page</span><span>Mac app (Tauri)</span><span>534 automated tests</span><span>Scored against hand-checked answers</span></p>
+    </section>
+
+    <section class="sub-body" aria-label="Details">
+      <div class="sub-grid">
+        <div class="card sub-wide">
+          <h2 class="card-label">The problem: nobody can check the reasoning</h2>
+          <p class="sub-text">In June 2026, SEBI passed an ex-parte order against Rajesh Exports, alleging roughly ₹15.15 lakh crore of misrepresented revenue across FY21–25. The numbers had been public for years. It came to light through a shareholder complaint, not the audit.</p>
+          <p class="sub-text">&ldquo;Chat with your PDF&rdquo; tools give confident answers that nobody can defend to an auditor or a risk committee. Glass is built so every answer can be checked.</p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">Maths in code, words from the model</h2>
+          <ul class="sub-list">
+            <li><b>Code does all the maths.</b> Altman Z-Score, Beneish M-Score and every other ratio come from tested TypeScript, checked against Enron's known numbers. The model never does arithmetic.</li>
+            <li><b>The model (Gemini) only reads and explains:</b> related-party notes, contingent liabilities, the auditor's report.</li>
+            <li><b>A grounding check</b> throws away any number that doesn't match a computed value or a figure on a cited page.</li>
+          </ul>
+          <p class="small">Flags come from five families: solvency, earnings quality, related-party exposure, audit signals and leverage.</p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">What it does today</h2>
+          <ul class="sub-list">
+            <li><b>Click any conclusion</b> and the source line lights up in the original PDF.</li>
+            <li><b>Ranked flag cards</b> and an evidence pack you can export for a committee.</li>
+            <li><b>Two worked examples</b> end to end: Rajesh Exports FY24, and TCS FY24 as the clean comparison.</li>
+            <li><b>Your own report:</b> you confirm each figure against its source, then it runs the statement figures and six ratio checks.</li>
+            <li><b>Runs on your computer</b>, as a Mac app or in the browser. No accounts. The only network traffic is the calls to the model.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">How it's checked, and its limits</h2>
+          <ul class="sub-list">
+            <li><b>534 automated tests</b> (November 2026) cover the maths, the model's answers, figure extraction, the screens and the scoring.</li>
+            <li><b>Five sets of hand-checked answers</b> score the maths, real and false flags, and whether citations match.</li>
+            <li><b>Not general yet.</b> Runs fully on two prepared reports for now. Next: any annual report, scored the same way.</li>
+            <li><b>It never says fraud.</b> It says what to investigate.</li>
+            <li><b>Not released publicly yet.</b></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-label">Why I'm building it</h2>
+          <p class="sub-text">Banks and auditors want AI they can audit. Glass is a small working version: a check enforces what the model must never do.</p>
+          <ul class="pills"><li>TypeScript</li><li>React</li><li>Vite</li><li>Tauri</li><li>Gemini</li><li>pdf.js</li><li>Node</li></ul>
+          <p class="sub-text">The code is private until release. I'm happy to walk you through it, the scoring and the decision records.</p>
+          <p class="sub-links"><a href="mailto:tiwari.kalpit@gmail.com">Email me</a> <a href="/">← Back to Kalpit Tiwari</a></p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-look">
+      <p>Prefer paper? Switch looks.</p>
+      <fieldset class="look-switch look-switch--footer">
+        <legend class="look-label">Look</legend>
+        <label><input type="radio" name="look-footer" value="glass" checked /><span>Glass</span></label>
+        <label><input type="radio" name="look-footer" value="paper" /><span>Paper</span></label>
+      </fieldset>
+    </div>
+    <p class="footer-links">
+      <a href="mailto:tiwari.kalpit@gmail.com">Email</a> ·
+      <a href="https://linkedin.com/in/kalpitt" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/kalpitt" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.instagram.com/kalpit_tiwari/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://x.com/kalpit_tiwari" target="_blank" rel="noopener">X</a> ·
+      <a href="/dispatch/">Dispatch</a> ·
+      <a href="/KalpitTiwari_Resume_AI_Transformation.pdf" target="_blank" rel="noopener">Resume</a>
+    </p>
+  </footer>
+
+</body>
+</html>
